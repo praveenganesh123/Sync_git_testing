@@ -1,0 +1,6 @@
+id: superstore_sales
+type: view
+base: superstore_orders
+name: Superstore sales
+description: "Self-serve entry point for Executive Sales Analytics"
+contents: [{name: Sales KPIs, measures: [sales, profit, quantity, orders, customers, profit_margin, avg_order_value, avg_discount, loss_lines, line_count, max_line_sales, median_line_sales], dimensions: [order_date, order_month, order_year, order_quarter, weekday, ship_mode, segment, region, state, city, category, sub_category, product_name, customer_name, profit_flag, discount_band]}]
