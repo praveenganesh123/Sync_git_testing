@@ -1,0 +1,6 @@
+id: global_sales
+type: view
+base: global_orders
+name: Global sales
+description: "Self-serve entry point for Advanced Analytics and SQL"
+contents: [{name: Global KPIs, measures: [sales, profit, quantity, shipping_cost, orders, customers, profit_margin, avg_order_value, shipping_cost_pct, avg_discount], dimensions: [order_date, order_month, order_year, segment, market, region, country, category, sub_category, product_name, ship_mode, order_priority, customer_name]}]
