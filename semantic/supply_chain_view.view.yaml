@@ -1,0 +1,6 @@
+id: supply_chain_view
+type: view
+base: supply_chain
+name: Supply chain
+description: "Self-serve entry point for Supply Chain Analytics"
+contents: [{name: Supply chain KPIs, measures: [revenue, units_sold, avg_stock_level, low_stock_skus, avg_lead_time, avg_shipping_time, shipping_cost, avg_shipping_cost, manufacturing_cost, avg_defect_rate, order_quantity, production_volume, sku_count, revenue_per_unit, failed_inspections, inspection_fail_rate], dimensions: [sku, product_type, supplier_name, location, shipping_carriers, transportation_modes, routes, inspection_results, customer_demographics, stock_band]}]
