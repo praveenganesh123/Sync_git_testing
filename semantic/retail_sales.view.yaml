@@ -1,0 +1,6 @@
+id: retail_sales
+type: view
+base: retail_lines
+name: Retail sales
+description: "Self-serve entry point for Customer 360"
+contents: [{name: Retail KPIs, measures: [revenue, returns_value, units, invoices, customers, avg_order_value, return_rate, revenue_per_customer], dimensions: [invoice, stockcode, description, invoice_date, invoice_month, customer_id, country, is_cancel, line_amount, unit_price]}]
